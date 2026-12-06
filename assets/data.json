@@ -1,0 +1,325 @@
+{
+ "briefs": [
+  {
+   "date": "2026-12-05",
+   "headline": "Russian missile attack on Kyiv kills two, injures at least 11",
+   "lat": 50.4,
+   "lon": 30.5,
+   "n": 4,
+   "region": "EUROPE",
+   "source": "Al Jazeera"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Trump names UN envoy Mike Waltz as White House press secretary",
+   "lat": 38.9,
+   "lon": -77.6,
+   "n": 5,
+   "region": "N AMERICA",
+   "source": "BBC"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Nvidia chief Huang said 'I do not recall' 138 times in House testimony",
+   "lat": 38.9,
+   "lon": -76.4,
+   "n": 6,
+   "region": "BUSINESS",
+   "source": "BBC"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Bolton gets six months in prison in classified-docs case",
+   "lat": 38.9,
+   "lon": -77.0,
+   "n": 7,
+   "region": "N AMERICA",
+   "source": "AP"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Mangione says he's 'not a hero' in apology letter",
+   "lat": 40.7,
+   "lon": -74.0,
+   "n": 8,
+   "region": "N AMERICA",
+   "source": "NPR"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "US military executes Fort Hood attacker by firing squad",
+   "lat": 31.1,
+   "lon": -97.8,
+   "n": 9,
+   "region": "N AMERICA",
+   "source": "BBC"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Man shot by ICE officer in Texas left in critical condition",
+   "lat": 31.0,
+   "lon": -99.0,
+   "n": 10,
+   "region": "N AMERICA",
+   "source": "Reuters"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "AI labs' discovery prompts US encryption warning",
+   "lat": 37.8,
+   "lon": -122.4,
+   "n": 11,
+   "region": "BUSINESS",
+   "source": "BBC"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Japan scrambles jets as Russian helicopter nears Senkaku Islands",
+   "lat": 25.9,
+   "lon": 123.5,
+   "n": 12,
+   "region": "ASIA",
+   "source": "Japan Times"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Malaysia and Singapore push joint economic zone as US tariffs bite",
+   "lat": 1.5,
+   "lon": 103.8,
+   "n": 13,
+   "region": "SE ASIA",
+   "source": "SCMP"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "ICC hears testimony linking ex-president Duterte to death squads",
+   "lat": 14.6,
+   "lon": 121.0,
+   "n": 14,
+   "region": "ASIA",
+   "source": "Al Jazeera"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "23 migrants found dead after boat sinks off Tunisia",
+   "lat": 34.0,
+   "lon": 10.5,
+   "n": 15,
+   "region": "AFRICA",
+   "source": "Al Jazeera"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Cuba condemns leaflet-dropping plane that violated its airspace",
+   "lat": 23.1,
+   "lon": -82.4,
+   "n": 16,
+   "region": "LATIN AMERICA",
+   "source": "Reuters"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Albanese to make first Mar-a-Lago visit as Trump moves G20 dinner",
+   "lat": -35.3,
+   "lon": 149.1,
+   "n": 17,
+   "region": "OCEANIA",
+   "source": "The Guardian"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+   "lat": 26.5,
+   "lon": 56.3,
+   "n": 18,
+   "region": "MIDDLE EAST",
+   "source": "Al Jazeera"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Gaia telescope may have found the debated planet Proxima c",
+   "lat": null,
+   "lon": null,
+   "n": 19,
+   "region": "SCIENCE",
+   "source": "The New York Times"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Delhi's air turns so toxic that families keep their toddlers indoors",
+   "lat": 28.6,
+   "lon": 77.2,
+   "n": 20,
+   "region": "ENVIRONMENT",
+   "source": "BBC"
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Trump posthumously pardons jazz legend Billie Holiday",
+   "lat": 38.9,
+   "lon": -78.2,
+   "n": 21,
+   "region": "CULTURE",
+   "source": "Reuters"
+  }
+ ],
+ "day": "2026-12-05",
+ "day_label": "SATURDAY 5 DECEMBER 2026",
+ "leads": [
+  {
+   "date": "2026-12-05",
+   "headline": "Truck fire in Fujian tunnel kills 26",
+   "lat": 27.2,
+   "lon": 120.2,
+   "n": 1,
+   "ph": 300,
+   "photo": "photo_fujian.zraw",
+   "photo_credit": "Photo: SCMP / CCTV",
+   "photo_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/ba1cb50a-4d03-40a6-8952-9273d7763d29_467ddecd.jpg?itok=OEyVcp-6&v=1796442313",
+   "pw": 636,
+   "region": "ASIA · CHINA",
+   "source": "Reuters · CCTV · SCMP",
+   "summary": "A truck caught fire in the Jikeng Tunnel in Fuding, filling it with smoke. CCTV put the death toll at 26."
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "F-16 crashes at Hormuz; pilot rescued",
+   "lat": 26.5,
+   "lon": 56.3,
+   "n": 2,
+   "ph": 300,
+   "photo": "photo_hormuz.zraw",
+   "photo_credit": "Photo: BBC",
+   "photo_url": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+   "pw": 636,
+   "region": "MIDDLE EAST · HORMUZ",
+   "source": "BBC · Reuters · NYT",
+   "summary": "The jet went down off Oman and its pilot was rescued by a US drone boat. The US military is investigating whether friendly fire brought it down."
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Eight hostages killed at Barrick mine, Pakistan",
+   "lat": 29.0,
+   "lon": 62.0,
+   "n": 3,
+   "ph": 300,
+   "photo": "photo_pakistan.zraw",
+   "photo_credit": "Photo: SCMP",
+   "photo_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/0c7c4ec3-e934-4adb-8d1b-5473f0f07c6f_e1d73be6.jpg?itok=0jWm1ltz&v=1796432866",
+   "pw": 636,
+   "region": "SOUTH ASIA · PAKISTAN",
+   "source": "AP · CBC · SCMP",
+   "summary": "Separatist militants raided a Barrick camp in Balochistan, killing eight hostages including foreigners. Pakistan says all the attackers are dead."
+  }
+ ],
+ "markets": [
+  {
+   "asof": "2026-12-04",
+   "chg": "-1.47%",
+   "name": "S&P 500",
+   "source": "Yahoo Finance",
+   "up": false,
+   "value": "7,297"
+  },
+  {
+   "asof": "2026-12-04",
+   "chg": "-2.59%",
+   "name": "Nasdaq 100",
+   "source": "Yahoo Finance",
+   "up": false,
+   "value": "26,895"
+  },
+  {
+   "asof": "2026-12-04",
+   "chg": "-2.70%",
+   "name": "Nikkei 225",
+   "source": "Yahoo Finance",
+   "up": false,
+   "value": "59,945"
+  },
+  {
+   "asof": "2026-12-04",
+   "chg": "+0.33%",
+   "name": "Gold",
+   "source": "Yahoo Finance",
+   "up": true,
+   "value": "3,783"
+  },
+  {
+   "asof": "2026-12-04",
+   "chg": "-1.43%",
+   "name": "Oil WTI",
+   "source": "Yahoo Finance",
+   "up": false,
+   "value": "83.15"
+  },
+  {
+   "asof": "2026-12-04",
+   "chg": "",
+   "name": "EUR / USD",
+   "source": "ECB via Frankfurter",
+   "up": true,
+   "value": "1.0801"
+  },
+  {
+   "asof": "2026-12-04",
+   "chg": "",
+   "name": "USD / JPY",
+   "source": "ECB via Frankfurter",
+   "up": true,
+   "value": "161.05"
+  },
+  {
+   "asof": "2026-12-05",
+   "chg": "-13.8% 24h",
+   "name": "Bitcoin",
+   "source": "Reuters",
+   "up": false,
+   "value": "41,399"
+  }
+ ],
+ "weather": [
+  {
+   "city": "Tokyo",
+   "cond": "Overcast",
+   "hi": 16,
+   "lo": 5,
+   "source": "Open-Meteo"
+  },
+  {
+   "city": "Delhi",
+   "cond": "Overcast",
+   "hi": 23,
+   "lo": 13,
+   "source": "Open-Meteo"
+  },
+  {
+   "city": "London",
+   "cond": "Overcast",
+   "hi": 10,
+   "lo": 9,
+   "source": "Open-Meteo"
+  },
+  {
+   "city": "New York",
+   "cond": "Rain",
+   "hi": 20,
+   "lo": 8,
+   "source": "Open-Meteo"
+  },
+  {
+   "city": "Cairo",
+   "cond": "Overcast",
+   "hi": 19,
+   "lo": 10,
+   "source": "Open-Meteo"
+  },
+  {
+   "city": "Sydney",
+   "cond": "Overcast",
+   "hi": 26,
+   "lo": 20,
+   "source": "Open-Meteo"
+  }
+ ]
+}
